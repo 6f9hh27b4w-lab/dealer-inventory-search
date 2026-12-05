@@ -1,0 +1,7 @@
+# EXAMPLE DATA ONLY: fictional dealers, fake inventory. Replace with your own store list.
+dealer,city,tier,status,distance_miles,feed
+Example Motors,Springfield,local,in,5,feeds/example_motors.json
+Sample Auto Group,Shelbyville,local,in,22,feeds/sample_auto_group.json
+Far Away Cars,Faraway,regional,in,180,feeds/example_motors.json
+Excluded Dealer,Springfield,local,out,3,feeds/example_motors.json
+Broken Feed Motors,Ogdenville,local,in,12,feeds/missing.json
