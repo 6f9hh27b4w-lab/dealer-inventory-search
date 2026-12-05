@@ -1,0 +1,24 @@
+[
+ {
+  "year": 2021,
+  "make": "Porsche",
+  "model": "Cayenne",
+  "trim": "Base",
+  "condition": "used",
+  "miles": 42100,
+  "price": 40995,
+  "vin": "XK2DEG0D4PCF43ESF",
+  "url": "https://example.org/vehicle/a"
+ },
+ {
+  "year": 2022,
+  "make": "Porsche",
+  "model": "Macan",
+  "trim": "Base",
+  "condition": "used",
+  "miles": "44,900",
+  "price": "$39,200",
+  "vin": "NOTAVALIDVIN123456",
+  "url": "https://example.org/vehicle/b"
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "vehicles": [
+  {
+   "modelYear": 2021,
+   "make": "Porsche",
+   "model": "Cayenne",
+   "trim": "Base",
+   "type": "Used",
+   "mileage": "42,100 mi",
+   "internetPrice": "$41,995",
+   "vin": "XK2DEG0D4PCF43ESF",
+   "link": "https://example.com/inventory/1"
+  },
+  {
+   "modelYear": 2020,
+   "make": "Porsche",
+   "model": "Macan",
+   "trim": "S",
+   "type": "Used",
+   "mileage": "47,800",
+   "internetPrice": "$36,500",
+   "vin": "W8Y5VEH9XLYK83CEX",
+   "link": "https://example.com/inventory/2"
+  },
+  {
+   "modelYear": 2019,
+   "make": "Porsche",
+   "model": "Cayenne",
+   "trim": "E-Hybrid",
+   "type": "Used",
+   "mileage": "61,000",
+   "internetPrice": "$38,000",
+   "vin": "YZ86EFU71DW5V1ZB6",
+   "link": "https://example.com/inventory/3"
+  }
+ ]
+}
