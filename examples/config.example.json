@@ -1,0 +1,7 @@
+{
+  "_comment": "EXAMPLE CONFIG with fictional sample data. Point store_list at your own CSV.",
+  "store_list": "stores.example.csv",
+  "tiers": ["local"],
+  "max_distance_miles": 50,
+  "watch_dir": "state/watches"
+}
